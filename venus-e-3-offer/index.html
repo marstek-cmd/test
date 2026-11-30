@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Marstek Venus E 3.0 home battery — make your solar work after sunset | Marstek Energy PH</title>
-<meta name="description" content="Store your excess solar energy during the day and use it at night. Marstek Venus E 3.0 home battery, ₱120,000 unit price, from an official authorized distributor. Get a free energy consultation.">
+<title>Already have solar but still paying high electricity bills? | Marstek Venus E 3.0 | Marstek Energy PH</title>
+<meta name="description" content="Store your excess solar energy, save more on electricity, and stay prepared for brownouts. Marstek Venus E 3.0 battery storage for existing solar owners. Get a free consultation.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0B1021">
-<meta property="og:title" content="Make your solar work even after sunset.">
-<meta property="og:description" content="Store your excess solar energy during the day, use it at night, and keep your home powered during brownouts. Get a free energy consultation.">
+<meta property="og:title" content="Already have solar but still paying high electricity bills?">
+<meta property="og:description" content="Store your excess solar energy, save more on electricity, and stay prepared for brownouts. Get a free consultation.">
 <meta property="og:image" content="https://marstekenergy.ph/venus-e-3-offer/img/venus-e-3.webp">
 <link rel="icon" href="/venus-e-3-offer/img/icon.png">
 <link rel="preload" as="image" href="/venus-e-3-offer/img/venus-e-3.webp" imagesrcset="/venus-e-3-offer/img/venus-e-3-400.webp 400w, /venus-e-3-offer/img/venus-e-3.webp 800w" imagesizes="(min-width: 900px) 480px, 300px" fetchpriority="high">
@@ -165,7 +165,7 @@ button[disabled] { opacity: .7; cursor: progress; }
 .combo__list li.is-active, .combo__list li[data-i]:hover { background: color-mix(in srgb, var(--egp-accent) 10%, var(--egp-surface)); }
 .combo__list .combo__none { cursor: default; color: var(--egp-ink-soft); font-size: .9375rem; }
 
-/* Marstek Energy PH — Venus E 3.0 offer page, V5.
+/* Marstek Energy PH — Venus E 3.0 offer page, V6.
    Same brand: Inter (self-hosted, one variable file), midnight navy, electric blue, cyan accent.
    One radius, one icon size, one button. No cards, no gradients: space and type carry the layout.
    Motion is limited to: hero image fade, press / select feedback, accordions. */
@@ -181,76 +181,89 @@ button[disabled] { opacity: .7; cursor: progress; }
   --line: #E2E6ED;
   --on-navy: rgba(255, 255, 255, .86); --on-navy-2: rgba(255, 255, 255, .7);
   --r: 12px;
-  --gutter: clamp(1.25rem, 5vw, 2.5rem);
+  --gutter: clamp(1.25rem, 5.6vw, 2.5rem);     /* 20–24px on phones */
   --shell: min(1080px, calc(100% - 2 * var(--gutter)));
-  --pad: clamp(4rem, 10vw, 7rem);          /* between sections */
-  --gap: clamp(2rem, 5vw, 3rem);           /* heading to content */
+  --pad: clamp(3rem, 8vw, 5.5rem);            /* between sections: 48px on phones */
+  --gap: clamp(1.5rem, 4vw, 2.5rem);          /* heading to content: 24px on phones */
 
   --egp-ink: var(--ink); --egp-ink-soft: var(--ink-2); --egp-line: #CBD2DD; --egp-surface: #fff;
   --egp-accent: var(--blue); --egp-accent-ink: #fff; --egp-radius: var(--r);
   --egp-font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
-body { background: var(--white); font-size: 1.0625rem; line-height: 1.6; overflow-x: clip; }
+body { background: var(--white); font-size: 1rem; line-height: 1.6; overflow-x: clip; }
 .shell { width: var(--shell); margin-inline: auto; }
 .shell--narrow { max-width: 720px; }
 h1, h2, h3 { font-weight: 700; text-wrap: balance; }
-h1 { font-size: clamp(2.25rem, 1.4rem + 3.8vw, 3.75rem); line-height: 1.06; letter-spacing: -.035em; }
-h2 { font-size: clamp(1.75rem, 1.35rem + 1.9vw, 2.625rem); line-height: 1.12; letter-spacing: -.03em; }
-h3 { font-size: 1.125rem; line-height: 1.3; letter-spacing: -.012em; }
-.fine { margin-top: var(--gap); font-size: .9375rem; line-height: 1.55; color: var(--ink-2); max-width: 40em; }
+h1 { font-size: clamp(1.875rem, 1.2rem + 3.4vw, 3.5rem); line-height: 1.15; letter-spacing: -.03em; }
+h2 { font-size: clamp(1.5rem, 1.2rem + 1.5vw, 2.375rem); line-height: 1.2; letter-spacing: -.025em; }
+h3 { font-size: 1.0625rem; line-height: 1.3; letter-spacing: -.01em; }
+.hl { color: var(--cyan); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.lead { margin-top: .75rem; color: var(--ink-2); max-width: 34em; }
+.note { margin-top: .75rem; font-size: .9375rem; color: var(--on-navy-2); }
+.note--ink { text-align: center; color: var(--ink-2); }
+.fine { margin-top: 1.5rem; font-size: .875rem; line-height: 1.55; color: var(--ink-2); max-width: 40em; }
 .caption { margin-top: 1.25rem; font-size: .9375rem; color: var(--ink-2); }
 svg { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
-.ic { width: 28px; height: 28px; flex: none; color: var(--blue); }
+.ic { width: 24px; height: 24px; flex: none; color: var(--blue); }
 
 /* ---- The one button ---- */
-.btn { display: inline-flex; align-items: center; justify-content: center; width: 100%; min-height: 56px; padding: 14px 28px;
+.btn { display: inline-flex; align-items: center; justify-content: center; width: 100%; min-height: 56px; padding: 14px 24px;
   border: 0; border-radius: var(--r); background: var(--blue); color: #fff; font: 600 1.0625rem/1.25 var(--egp-font);
   text-align: center; text-decoration: none; cursor: pointer; transition: background .15s, transform .15s; }
 .btn:hover { background: var(--blue-press); }
 .btn:active { transform: scale(.98); }
 .cta-row { margin-top: var(--gap); }
-.textlink { display: inline-block; margin-top: .5rem; color: var(--blue); font-weight: 600; text-underline-offset: 3px; }
+.textlink { display: inline-block; margin-top: 1.5rem; color: var(--blue); font-weight: 600; text-underline-offset: 3px; }
 .textlink svg { display: inline-block; width: 16px; height: 16px; margin-left: 6px; vertical-align: -2px; stroke-width: 2; }
 
 .sec { padding: var(--pad) 0; }
 .sec--cool { background: var(--cool); }
 
 /* ---- Top ---- */
-.top { background: var(--navy); padding: 12px 0; }
+.top { background: var(--navy); padding: 6px 0; }
 .top__in { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-.top__logo { height: 26px; width: auto; }
-.top__call { color: #fff; font-weight: 600; font-size: .9375rem; text-decoration: none; padding: 10px 0; white-space: nowrap; }
+.top__logo { height: 22px; width: auto; }
+.top__call { color: var(--on-navy); font-weight: 600; font-size: .875rem; text-decoration: none; padding: 6px 0; white-space: nowrap; }
 
 /* ---- 01 Hero ---- */
-.hero { background: var(--navy); color: #fff; padding: clamp(1.5rem, 4vw, 4rem) 0 clamp(3rem, 7vw, 5.5rem); }
+.hero { background: var(--navy); color: #fff; padding: clamp(1.25rem, 4vw, 4rem) 0 clamp(2.5rem, 7vw, 5rem); }
 .hero__grid { display: grid; gap: 1.25rem; }
-.hero__lead { margin-top: 1rem; font-size: clamp(1.0625rem, 1rem + .4vw, 1.25rem); line-height: 1.5; color: var(--on-navy); max-width: 30em; text-wrap: pretty; }
-.hero__img { width: min(62vw, 300px); margin: 0 auto; aspect-ratio: 1; object-fit: contain; animation: ease-in .5s ease-out both; }
+.hero__lead { margin-top: 1rem; font-size: clamp(1rem, .95rem + .4vw, 1.25rem); line-height: 1.6; color: var(--on-navy); max-width: 30em; text-wrap: pretty; }
+.hero__img { width: min(72vw, 320px); margin: 0 auto; aspect-ratio: 1; object-fit: contain; filter: drop-shadow(0 0 36px rgba(41, 73, 245, .55)); animation: ease-in .5s ease-out both; }
 @keyframes ease-in { from { opacity: 0; transform: translateY(8px); } }
 .offer__name { font-size: 1rem; font-weight: 600; color: var(--on-navy); }
-.offer__row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin: 2px 0 1.25rem; }
-.price { font-size: clamp(2.5rem, 2rem + 2.4vw, 3.5rem); font-weight: 700; letter-spacing: -.04em; line-height: 1.1; }
-.was { font-size: 1.0625rem; text-decoration: line-through; color: var(--on-navy-2); }
-.save { align-self: center; padding: 4px 12px; border-radius: 999px; background: var(--cyan); color: var(--navy); font-size: .875rem; font-weight: 700; white-space: nowrap; }
+.offer__row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin-bottom: 1.25rem; }
+.price { font-size: clamp(2.5rem, 2.1rem + 2vw, 3.25rem); font-weight: 700; letter-spacing: -.035em; line-height: 1.1; }
+.was { margin-top: 6px; font-size: 1rem; line-height: 1.3; text-decoration: line-through; color: var(--on-navy-2); }
+.save { padding: 4px 12px; border-radius: 999px; background: var(--cyan); color: var(--navy); font-size: .875rem; font-weight: 700; white-space: nowrap; }
 
 /* ---- Icon rows: benefits (02) and credibility (06) ---- */
-.rows { display: grid; gap: 2rem; margin-top: var(--gap); }
-.rows li { display: flex; gap: 16px; }
+.rows { display: grid; gap: 1.5rem; margin-top: var(--gap); }
+.creds { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem 1rem; margin-top: var(--gap); }
+.creds li { display: flex; flex-direction: column; gap: 8px; font-size: .9375rem; font-weight: 600; line-height: 1.35; }
+.creds small { display: block; font-size: .8125rem; font-weight: 400; color: var(--ink-2); }
+.creds b { display: block; font-weight: 600; white-space: nowrap; }
+.rows li { display: flex; gap: 14px; }
 .rows .ic { margin-top: 1px; }
 .rows p { margin-top: 4px; color: var(--ink-2); }
 .rows p b { font-weight: 600; color: var(--ink); white-space: nowrap; }
 .rows p a { color: var(--blue); font-weight: 600; white-space: nowrap; }
 
 /* ---- 03 Appliances and specifications ---- */
-.apps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem 12px; margin-top: var(--gap); }
-.apps li { display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; font-size: .9375rem; font-weight: 500; line-height: 1.3; }
-.keys { display: grid; gap: 1.5rem; margin-top: var(--gap); padding-top: var(--gap); border-top: 1px solid var(--line); }
-.keys dd { font-size: clamp(1.75rem, 1.4rem + 1.6vw, 2.375rem); font-weight: 700; letter-spacing: -.03em; line-height: 1.15; }
-.keys dt { margin-top: 2px; color: var(--ink-2); }
+.apps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem 12px; margin-top: var(--gap); }
+.apps li { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; font-size: .875rem; font-weight: 500; line-height: 1.3; }
+.apps__by { margin-top: var(--gap); font-weight: 600; }
+.apps__by + .fine { margin-top: .5rem; }
+.keys { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: var(--gap); }
+.keys > div { padding: 14px 16px; border-radius: var(--r); background: #fff; }
+.keys dd { font-size: clamp(1.25rem, 1.1rem + .8vw, 1.625rem); font-weight: 700; letter-spacing: -.02em; line-height: 1.2; }
+.keys dt { margin-top: 2px; font-size: .875rem; line-height: 1.35; color: var(--ink-2); }
 
 /* ---- Accordions ---- */
-.fold { margin-top: var(--gap); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-.fold summary, .faq summary { position: relative; list-style: none; cursor: pointer; font-weight: 600; padding: 18px 40px 18px 0; }
+.fold { margin-top: 1.5rem; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.fold > p { padding-bottom: 16px; font-size: .9375rem; color: var(--ink-2); }
+.fold summary, .faq summary { position: relative; list-style: none; cursor: pointer; font-weight: 600; padding: 16px 40px 16px 0; }
 .fold summary::-webkit-details-marker, .faq summary::-webkit-details-marker, .inline summary::-webkit-details-marker { display: none; }
 .fold summary::after, .faq summary::after { content: ""; position: absolute; right: 6px; top: 50%; width: 10px; height: 10px; margin-top: -8px;
   border: solid var(--blue); border-width: 0 2px 2px 0; transform: rotate(45deg); transition: transform .2s; }
@@ -258,25 +271,28 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round
 .fold[open] > :not(summary), .faq details[open] > p { animation: unfold .2s ease-out; }
 @keyframes unfold { from { opacity: 0; transform: translateY(-4px); } }
 .specs { padding-bottom: 8px; }
-.specs > div { display: grid; grid-template-columns: minmax(8rem, 42%) 1fr; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); font-size: 1rem; }
+.specs > div { display: grid; grid-template-columns: minmax(7.5rem, 40%) 1fr; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); font-size: .9375rem; }
 .specs dt { color: var(--ink-2); }
 .specs dd { font-weight: 600; }
 .inline summary { display: inline-block; list-style: none; cursor: pointer; color: var(--blue); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; padding: 6px 0; }
 
 /* ---- 04 Consultation form ---- */
 .deal { background: var(--navy); color: #fff; padding: var(--pad) 0; }
-.deal__grid { display: grid; gap: 2rem; }
-.deal__lead { margin-top: 1rem; font-size: clamp(1.0625rem, 1rem + .3vw, 1.1875rem); line-height: 1.5; color: var(--on-navy); max-width: 26em; }
+.deal__grid { display: grid; gap: 1.5rem; }
+.deal__lead { margin-top: .75rem; line-height: 1.6; color: var(--on-navy); max-width: 26em; }
 .deal__form { padding: clamp(16px, 5vw, 40px); border-radius: var(--r); background: #fff; color: var(--ink); }
-.field { margin-bottom: 22px; }
+.field { margin-bottom: 20px; }
+.field input[type="text"], .field input[type="tel"] { min-height: 52px; font-size: 1rem; }
+.choices--chips .choice span { min-height: 48px; }
 .choices--chips { grid-template-columns: 1fr 1fr; }
 .choices--chips .choice:last-child { grid-column: 1 / -1; }
 .choices--chips .choice span { padding-inline: 4px; font-size: .875rem; }
-.privacy { margin-top: 16px; font-size: .875rem; line-height: 1.5; color: var(--ink-2); }
+.privacy { margin-top: 12px; font-size: .8125rem; line-height: 1.5; color: var(--ink-2); text-align: center; }
 .privacy a, .thanks a { color: var(--blue); font-weight: 600; }
 .thanks { outline: 0; }
 .thanks h2 { font-size: clamp(1.5rem, 1.3rem + 1vw, 2rem); }
 .thanks p { color: var(--ink-2); margin-top: 1rem; }
+.thanks h2 + p { margin-top: .75rem; }
 .thanks__mark { display: grid; place-items: center; width: 56px; height: 56px; margin-bottom: 1.25rem; border-radius: 50%; background: var(--blue); color: #fff; }
 .thanks__mark svg { width: 28px; height: 28px; stroke-width: 2.6; }
 .thanks .thanks__ref { color: var(--ink); }
@@ -285,7 +301,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round
 .homes, .faces { display: flex; gap: 12px; margin: var(--gap) calc(-1 * var(--gutter)) 0; padding: 0 var(--gutter); overflow-x: auto;
   scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter); scrollbar-width: none; overscroll-behavior-x: contain; }
 .homes::-webkit-scrollbar, .faces::-webkit-scrollbar { display: none; }
-.homes li { flex: 0 0 66%; max-width: 300px; scroll-snap-align: start; }
+.homes li { flex: 0 0 64%; max-width: 280px; scroll-snap-align: start; }
 .homes button { display: block; width: 100%; padding: 0; border: 0; border-radius: var(--r); overflow: hidden; background: #DDE2EA; aspect-ratio: 3 / 4; cursor: zoom-in; }
 .homes img { width: 100%; height: 100%; object-fit: cover; }
 .zoom { width: min(92vw, 540px); max-height: 92dvh; padding: 0; border: 0; border-radius: var(--r); background: #000; overflow: visible; }
@@ -305,49 +321,53 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round
 .corp img { width: 100%; height: 100%; object-fit: cover; }
 
 /* ---- 07 Ambassadors: photographs, names underneath ---- */
-.faces li { flex: 0 0 66%; max-width: 300px; scroll-snap-align: start; }
+.faces li { flex: 0 0 64%; max-width: 280px; scroll-snap-align: start; }
 .faces img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: var(--r); background: #DDE2EA; }
-.faces span { display: block; margin-top: 10px; font-weight: 600; }
+.faces span { display: block; margin-top: 8px; font-size: .9375rem; font-weight: 600; }
 
 /* ---- 08 Awards ---- */
-.awards { display: grid; gap: 12px; margin-top: var(--gap); }
-.awards li { border-radius: var(--r); overflow: hidden; background: #151936; aspect-ratio: 900 / 440; }
-.awards img { width: 100%; height: 100%; object-fit: cover; }
+.awards { display: grid; gap: 1.25rem; margin-top: var(--gap); }
+.awards img { width: 100%; aspect-ratio: 900 / 440; object-fit: cover; border-radius: var(--r); background: #151936; }
+.awards span { display: block; margin-top: 8px; font-size: .9375rem; font-weight: 600; }
 
 /* ---- 09 FAQ ---- */
 .faq { margin-top: var(--gap); border-top: 1px solid var(--line); }
 .faq details { border-bottom: 1px solid var(--line); }
-.faq summary { padding: 20px 40px 20px 0; }
-.faq details p { padding: 0 0 22px; color: var(--ink-2); }
+.faq summary { padding: 16px 40px 16px 0; }
+.faq details p { padding: 0 0 18px; color: var(--ink-2); }
 
 /* ---- 10 Final call to action ---- */
 .final { background: var(--navy); color: #fff; padding: var(--pad) 0; text-align: center; }
-.final .btn { margin-top: 2rem; }
-.final__alt { margin-top: 1.5rem; font-size: .9375rem; color: var(--on-navy-2); }
+.final__lead { margin-top: .75rem; color: var(--on-navy); }
+.final .btn { margin-top: 1.5rem; }
+.final__alt { margin-top: 1.25rem; font-size: .9375rem; color: var(--on-navy-2); }
 .final__alt a { color: #fff; font-weight: 600; }
 
-.foot { background: var(--navy); color: var(--on-navy-2); padding: 28px 0 calc(28px + 84px + env(safe-area-inset-bottom)); border-top: 1px solid rgba(255, 255, 255, .1); font-size: .875rem; line-height: 1.6; }
+.foot { background: var(--navy); color: var(--on-navy-2); padding: 24px 0 calc(24px + 72px + env(safe-area-inset-bottom)); border-top: 1px solid rgba(255, 255, 255, .1); font-size: .875rem; line-height: 1.7; }
 .foot__in { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
 .foot img { height: 22px; width: auto; }
 .foot a { color: #fff; }
 
 /* ---- Sticky bar (phones): product, price, the one button ---- */
-.sticky { justify-content: space-between !important; gap: 12px; min-height: 60px !important; padding: 8px 8px 8px 16px !important;
+.sticky { justify-content: space-between !important; gap: 10px; min-height: 52px !important; padding: 6px 6px 6px 14px !important;
   border-radius: var(--r) !important; background: var(--navy) !important; border: 1px solid rgba(255, 255, 255, .16);
   transition-duration: .2s !important; }
 .sticky span { opacity: 1 !important; }
 .sticky__info { display: flex; flex-direction: column; line-height: 1.2; font-size: .8125rem !important; color: var(--on-navy-2); }
 .sticky__info b { font-weight: 600; white-space: nowrap; }
-.sticky__info i { font-style: normal; font-size: 1.0625rem; font-weight: 700; letter-spacing: -.02em; color: #fff; }
-.sticky__btn { display: grid; place-items: center; min-height: 44px; padding: 0 14px; border-radius: 8px; background: var(--blue); color: #fff; font-size: .9375rem !important; font-weight: 700 !important; white-space: nowrap; }
+.sticky__info i { font-style: normal; font-size: 1rem; font-weight: 700; letter-spacing: -.02em; color: #fff; }
+.sticky__btn { display: grid; place-items: center; min-height: 40px; padding: 0 12px; border-radius: 8px; background: var(--blue); color: #fff; font-size: .875rem !important; font-weight: 700 !important; white-space: nowrap; }
 
 @media (min-width: 640px) {
   .btn { width: auto; }
   .btn--full { width: 100%; }
   .cta-row, .final { text-align: center; }
   .apps { grid-template-columns: repeat(6, 1fr); }
-  .keys { grid-template-columns: repeat(3, 1fr); gap: 2rem; }
-  .rows--2 { grid-template-columns: 1fr 1fr; gap: 2.5rem 3rem; }
+  .keys { grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .creds { grid-template-columns: repeat(4, auto); justify-content: start; gap: 1.5rem 3rem; }
+  .rows { grid-template-columns: repeat(3, 1fr); gap: 2.5rem; }
+  .rows li { flex-direction: column; }
+  .note:not(.note--ink) { text-align: left; }
   .homes { display: grid; grid-template-columns: repeat(3, 1fr); margin-inline: 0; padding: 0; overflow: visible; }
   .homes li, .faces li { max-width: none; }
   .faces { flex-wrap: wrap; justify-content: center; margin-inline: 0; padding: 0; overflow: visible; }
@@ -360,8 +380,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round
   .hero__copy { grid-area: copy; align-self: end; }
   .hero__buy { grid-area: buy; align-self: start; }
   .hero__img { grid-area: img; width: 100%; max-width: 480px; margin: 0 0 0 auto; }
-  .rows--3 { grid-template-columns: repeat(3, 1fr); gap: 3rem; }
-  .rows--3 li { flex-direction: column; }
+  body { font-size: 1.0625rem; }
   .deal__grid { grid-template-columns: .85fr 1.15fr; gap: 5rem; align-items: start; }
   .deal__copy { position: sticky; top: 40px; padding-top: 2rem; }
   .homes { grid-template-columns: repeat(6, 1fr); }
@@ -397,7 +416,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round
 <header class="top">
   <div class="shell top__in">
     <img class="top__logo" src="/venus-e-3-offer/img/logo-light.webp" alt="Marstek Energy PH" width="280" height="61">
-    <a class="top__call" href="tel:+639778178787" data-cta="header_call">Call 0977 817 8787</a>
+    <a class="top__call" href="tel:+639778178787" data-cta="header_call">0977 817 8787</a>
   </div>
 </header>
 
@@ -407,73 +426,49 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round
 <section class="hero" data-section="hero">
   <div class="shell hero__grid">
     <div class="hero__copy">
-      <h1>Make your solar work even after sunset.</h1>
-      <p class="hero__lead">Store your extra solar energy by day. Use it at night and during brownouts.</p>
+      <h1>Already have solar but still paying <span class="hl">high electricity bills?</span></h1>
+      <p class="hero__lead">Store your excess solar energy, save more on electricity, and stay prepared for brownouts.</p>
     </div>
     <img class="hero__img" src="/venus-e-3-offer/img/venus-e-3.webp" srcset="/venus-e-3-offer/img/venus-e-3-400.webp 400w, /venus-e-3-offer/img/venus-e-3.webp 800w" sizes="(min-width: 900px) 480px, 300px" alt="Marstek Venus E 3.0 home battery" width="800" height="800" fetchpriority="high" decoding="async">
     <div class="hero__buy">
       <p class="offer__name">Marstek Venus E 3.0</p>
-      <p class="offer__row"><span class="price">₱120,000</span><span class="was">₱179,000</span><span class="save">Save ₱59,000</span></p>
-      <a class="btn btn--lg" href="#quote" data-cta="hero">Get a Free Consultation</a>
+      <p class="was"><span class="sr">Was </span>₱179,000</p>
+      <p class="offer__row"><span class="price">₱120,000</span><span class="save">Save ₱59,000</span></p>
+      <a class="btn" href="#quote" data-cta="hero">Get a Free Consultation</a>
+      <p class="note">Free consultation. No obligation to buy.</p>
     </div>
   </div>
 </section>
 
-<!-- 02 · Benefits -->
-<section class="sec" data-section="benefits">
+<!-- 02 · Credentials: the one distributor and company section -->
+<section class="sec sec--cool" data-section="credentials">
   <div class="shell">
-    <h2>Get more from the solar you already have.</h2>
-    <ul class="rows rows--3">
-      <li>
-        <svg class="ic"><use href="#i-peso"/></svg>
-        <div><h3>Lower your electricity expenses</h3><p>Use your stored solar energy at night instead of buying from the grid.</p></div>
-      </li>
-      <li>
-        <svg class="ic"><use href="#i-bolt"/></svg>
-        <div><h3>Stay comfortable during brownouts</h3><p>Keep selected essential appliances running when the power goes out.</p></div>
-      </li>
-      <li>
-        <svg class="ic"><use href="#i-swap"/></svg>
-        <div><h3>Keep your existing solar system</h3><p>Adds storage to compatible solar setups. No need to replace your panels.</p></div>
-      </li>
+    <h2>Your trusted MARSTEK partner.</h2>
+    <p class="lead">Official authorized distributor backed by Philippian Group of Companies.</p>
+    <ul class="creds">
+      <li><svg class="ic"><use href="#i-shield"/></svg><span>10-Year Warranty <small>(Subject to terms)</small></span></li>
+      <li><svg class="ic"><use href="#i-pin"/></svg><span>23 Assigned Territories</span></li>
+      <li><svg class="ic"><use href="#i-tool"/></svg><span>Local After-Sales Support</span></li>
+      <li><svg class="ic"><use href="#i-badge"/></svg><span>Distributor ID: <b>MSPH-AMS-26005</b></span></li>
     </ul>
-    <p class="fine">Results depend on your solar setup and usage. Our Energy Consultant will check what applies to your home.</p>
+    <a class="textlink" href="https://www.marstek.ph/distributors/" target="_blank" rel="noopener" data-cta="verify_distributor">Verify our accreditation<svg aria-hidden="true"><use href="#i-out"/></svg></a>
+    <details class="fold">
+      <summary>View the 23 territories</summary>
+      <p>Albay, Aurora, Bataan, Benguet, Camarines Norte, Camarines Sur, Catanduanes, Cavite, Davao del Norte, Ilocos Norte, Ilocos Sur, Laguna, Masbate, Metro Manila (NCR), Nueva Ecija, Occidental Mindoro, Oriental Mindoro, Pampanga, Pangasinan, Rizal, Sorsogon, Tarlac and Zambales.</p>
+    </details>
   </div>
 </section>
 
-<!-- 03 · Supported appliances and specifications -->
-<section class="sec sec--cool" data-section="appliances">
+<!-- 03 · Product benefits -->
+<section class="sec" data-section="benefits">
   <div class="shell">
-    <h2>Powers the appliances you use every day.</h2>
-    <ul class="apps">
-      <li><svg class="ic"><use href="#i-fridge"/></svg>Refrigerator</li>
-      <li><svg class="ic"><use href="#i-aircon"/></svg>Inverter aircon</li>
-      <li><svg class="ic"><use href="#i-fan"/></svg>Electric fans</li>
-      <li><svg class="ic"><use href="#i-light"/></svg>Lights</li>
-      <li><svg class="ic"><use href="#i-tv"/></svg>Television</li>
-      <li><svg class="ic"><use href="#i-wifi"/></svg>Wi-Fi</li>
+    <h2>Why add battery storage?</h2>
+    <ul class="rows">
+      <li><svg class="ic"><use href="#i-peso"/></svg><div><h3>Lower electricity bills</h3><p>Use your stored solar energy instead of buying more power from the grid.</p></div></li>
+      <li><svg class="ic"><use href="#i-bolt"/></svg><div><h3>Power during brownouts</h3><p>Keep your essential appliances running.</p></div></li>
+      <li><svg class="ic"><use href="#i-swap"/></svg><div><h3>Upgrade your existing solar</h3><p>Add battery storage to your compatible solar system.</p></div></li>
     </ul>
-    <dl class="keys">
-      <div><dd>5.12 kWh</dd><dt>Battery capacity</dt></div>
-      <div><dd>2,500 W</dd><dt>Output power</dt></div>
-      <div><dd>15.36 kWh</dd><dt>Maximum, with two more units</dt></div>
-    </dl>
-    <details class="fold">
-      <summary>Full technical specifications</summary>
-      <dl class="specs">
-        <div><dt>Battery capacity</dt><dd>5.12 kWh</dd></div>
-        <div><dt>Output power</dt><dd>2,500 W</dd></div>
-        <div><dt>Battery chemistry</dt><dd>LiFePO4, 10,000+ cycles</dd></div>
-        <div><dt>Solar compatibility</dt><dd>AC-coupled</dd></div>
-        <div><dt>Expandable</dt><dd>Up to 3 units (15.36 kWh)</dd></div>
-        <div><dt>Backup switchover</dt><dd>20 ms</dd></div>
-        <div><dt>Noise</dt><dd>Under 30 dB</dd></div>
-        <div><dt>Protection rating</dt><dd>IP65, indoor or outdoor</dd></div>
-        <div><dt>Size</dt><dd>48 × 15 × 62 cm</dd></div>
-        <div><dt>Connectivity</dt><dd>LAN, Wi-Fi, Bluetooth</dd></div>
-        <div><dt>Monitoring</dt><dd>Marstek app</dd></div>
-      </dl>
-    </details>
+    <p class="fine">Savings and backup performance depend on your usage and solar setup.</p>
   </div>
 </section>
 
@@ -481,26 +476,26 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round
 <section class="deal" id="quote" data-section="form">
   <div class="shell deal__grid">
     <div class="deal__copy" data-egp-form-intro>
-      <h2>Get your free consultation.</h2>
-      <p class="deal__lead">An Energy Consultant will call you with a recommendation and quotation for your home.</p>
+      <h2>Get a Free Energy Consultation</h2>
+      <p class="deal__lead">Our Energy Consultant will help you find the right battery setup for your home.</p>
     </div>
 
     <div class="deal__form">
       <form id="egp-form" novalidate>
         <div class="field" data-field="name">
-          <label for="f-name">Full name</label>
-          <input id="f-name" name="name" type="text" autocomplete="name" autocapitalize="words" spellcheck="false" enterkeyhint="next" placeholder="Juan Dela Cruz" maxlength="120" required>
+          <label for="f-name">Full Name</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" autocapitalize="words" spellcheck="false" enterkeyhint="next" maxlength="120" required>
           <p class="field__error" data-error-for="name" aria-live="polite"></p>
         </div>
 
         <div class="field" data-field="mobile">
-          <label for="f-mobile">Mobile number</label>
+          <label for="f-mobile">Mobile Number</label>
           <input id="f-mobile" name="mobile" type="tel" inputmode="tel" autocomplete="tel" enterkeyhint="next" placeholder="0917 123 4567" maxlength="20" required>
           <p class="field__error" data-error-for="mobile" aria-live="polite"></p>
         </div>
 
         <fieldset class="field" data-field="bill">
-          <legend>Average monthly electricity bill</legend>
+          <legend>Average Monthly Electricity Bill</legend>
           <div class="choices choices--chips">
             <label class="choice"><input type="radio" name="bill" value="under_3000"><span>Below ₱3,000</span></label>
             <label class="choice"><input type="radio" name="bill" value="3000_5000"><span>₱3,000–₱5,000</span></label>
@@ -526,28 +521,29 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round
         <!-- Left empty by people; filled by bots. The name is one no browser autofills. -->
         <div class="egp-hp" aria-hidden="true"><label>Leave this box empty <input name="egp_ref_note" type="text" tabindex="-1" autocomplete="off"></label></div>
 
-        <button class="btn btn--lg btn--full" type="submit" data-egp-submit>Get a Free Consultation</button>
+        <button class="btn btn--full" type="submit" data-egp-submit>Request a Free Consultation</button>
+        <p class="note note--ink">Free consultation. No obligation to buy.</p>
         <p class="egp-status" data-egp-status role="status" aria-live="polite"></p>
-        <p class="privacy">Free, with no obligation. By submitting, you agree to be contacted by Marstek Energy PH by call or text about your inquiry. See our Privacy Policy.</p>
+        <p class="privacy">By submitting, you agree to be contacted by Marstek Energy PH about your inquiry. See our Privacy Policy.</p>
       </form>
 
       <div id="egp-thanks" class="thanks" tabindex="-1" hidden>
         <span class="thanks__mark" aria-hidden="true"><svg><use href="#i-check"/></svg></span>
-        <h2>Thank you. We have your request.</h2>
-        <p>An Energy Consultant will call your mobile number to discuss your home and prepare your quotation.</p>
+        <h2>Thank you for your inquiry!</h2>
+        <p>Our Energy Consultant will call you to discuss your energy needs and prepare your quotation.</p>
         <p class="thanks__ref">Reference: <b data-egp-ref></b></p>
-        <p>Prefer to talk now? Call <a href="tel:+639778178787" data-cta="thanks_call">0977 817 8787</a>.</p>
+        <p>Need immediate assistance?<br><a href="tel:+639778178787" data-cta="thanks_call">Call 0977 817 8787</a></p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 05 · Real customers.
+<!-- 05 · Customer photos.
      One <li> per photo: add or remove a line to add or remove a photo (files: home-NN.webp 720×960
      and home-NN-s.webp 360×480 in img/). Publish only photos the customer has agreed to. -->
 <section class="sec" data-section="customers">
   <div class="shell">
-    <h2>Powering real Filipino homes.</h2>
+    <h2>Trusted by Filipino homeowners.</h2>
     <ul class="homes">
       <li><button type="button" data-zoom="/venus-e-3-offer/img/home-01.webp" aria-label="Enlarge photo 1 of 18"><img data-src="/venus-e-3-offer/img/home-01-s.webp" data-srcset="/venus-e-3-offer/img/home-01-s.webp 360w, /venus-e-3-offer/img/home-01.webp 720w" sizes="(min-width: 900px) 260px, (min-width: 640px) 31vw, 62vw" alt="A Marstek Energy PH customer with their Marstek home battery" width="360" height="480" decoding="async"></button></li>
       <li><button type="button" data-zoom="/venus-e-3-offer/img/home-02.webp" aria-label="Enlarge photo 2 of 18"><img data-src="/venus-e-3-offer/img/home-02-s.webp" data-srcset="/venus-e-3-offer/img/home-02-s.webp 360w, /venus-e-3-offer/img/home-02.webp 720w" sizes="(min-width: 900px) 260px, (min-width: 640px) 31vw, 62vw" alt="A Marstek Energy PH customer with their Marstek home battery" width="360" height="480" decoding="async"></button></li>
@@ -568,48 +564,33 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round
       <li><button type="button" data-zoom="/venus-e-3-offer/img/home-17.webp" aria-label="Enlarge photo 17 of 18"><img data-src="/venus-e-3-offer/img/home-17-s.webp" data-srcset="/venus-e-3-offer/img/home-17-s.webp 360w, /venus-e-3-offer/img/home-17.webp 720w" sizes="(min-width: 900px) 260px, (min-width: 640px) 31vw, 62vw" alt="A Marstek Energy PH customer with their Marstek home battery" width="360" height="480" decoding="async"></button></li>
       <li><button type="button" data-zoom="/venus-e-3-offer/img/home-18.webp" aria-label="Enlarge photo 18 of 18"><img data-src="/venus-e-3-offer/img/home-18-s.webp" data-srcset="/venus-e-3-offer/img/home-18-s.webp 360w, /venus-e-3-offer/img/home-18.webp 720w" sizes="(min-width: 900px) 260px, (min-width: 640px) 31vw, 62vw" alt="A Marstek Energy PH customer with their Marstek home battery" width="360" height="480" decoding="async"></button></li>
     </ul>
-    <p class="caption">Marstek Energy PH customers with their Marstek home battery.</p>
     <div class="cta-row">
       <a class="btn" href="#quote" data-cta="customers">Get a Free Consultation</a>
     </div>
   </div>
 </section>
 
-<!-- 06 · Credibility: distributor, coverage, warranty, support -->
-<section class="sec sec--cool" data-section="credibility">
+<!-- 06 · Appliance usage -->
+<section class="sec sec--cool" data-section="appliances">
   <div class="shell">
-    <h2>An official MARSTEK distributor you can verify.</h2>
-    <ul class="rows rows--2">
-      <li>
-        <svg class="ic"><use href="#i-badge"/></svg>
-        <div><h3>Authorized distributor</h3><p>Marstek Energy PH is backed by Philippian Group of Companies. Distributor ID <b>MSPH-AMS-26005</b>.</p>
-          <a class="textlink" href="https://www.marstek.ph/distributors/" target="_blank" rel="noopener" data-cta="verify_distributor">Verify on marstek.ph<svg aria-hidden="true"><use href="#i-out"/></svg></a></div>
-      </li>
-      <li>
-        <svg class="ic"><use href="#i-pin"/></svg>
-        <div><h3>23 assigned territories</h3>
-          <details class="inline">
-            <summary>See the list</summary>
-            <p>Albay, Aurora, Bataan, Benguet, Camarines Norte, Camarines Sur, Catanduanes, Cavite, Davao del Norte, Ilocos Norte, Ilocos Sur, Laguna, Masbate, Metro Manila (NCR), Nueva Ecija, Occidental Mindoro, Oriental Mindoro, Pampanga, Pangasinan, Rizal, Sorsogon, Tarlac and Zambales.</p>
-          </details></div>
-      </li>
-      <li>
-        <svg class="ic"><use href="#i-shield"/></svg>
-        <div><h3>10-year replacement warranty</h3><p>Up to 80% capacity retention, subject to warranty terms.</p></div>
-      </li>
-      <li>
-        <svg class="ic"><use href="#i-tool"/></svg>
-        <div><h3>Local after-sales support</h3><p>Call <a href="tel:+639778178787" data-cta="why_call">0977 817 8787</a> or <a href="tel:+639995217997" data-cta="why_call_2">0999 521 7997</a>.</p></div>
-      </li>
+    <h2>What can it power?</h2>
+    <ul class="apps">
+      <li><svg class="ic"><use href="#i-fridge"/></svg>Refrigerator</li>
+      <li><svg class="ic"><use href="#i-fan"/></svg>Electric fan</li>
+      <li><svg class="ic"><use href="#i-light"/></svg>LED lights</li>
+      <li><svg class="ic"><use href="#i-wifi"/></svg>Wi-Fi router</li>
+      <li><svg class="ic"><use href="#i-tv"/></svg>Television</li>
+      <li><svg class="ic"><use href="#i-aircon"/></svg>Inverter air conditioner</li>
     </ul>
-
+    <p class="apps__by">Powered by a 5.12 kWh battery.</p>
+    <p class="fine">Actual runtime and supported appliances depend on your usage and installation.</p>
   </div>
 </section>
 
 <!-- 07 · Brand ambassadors -->
 <section class="sec" data-section="ambassadors">
   <div class="shell">
-    <h2>MARSTEK brand ambassadors</h2>
+    <h2>MARSTEK Brand Ambassadors</h2>
     <ul class="faces">
       <li><img data-src="/venus-e-3-offer/img/amb-dingdong-dantes.webp" alt="Dingdong Dantes, Marstek brand ambassador, with a Marstek Venus E" width="640" height="640" decoding="async"><span>Dingdong Dantes</span></li>
       <li><img data-src="/venus-e-3-offer/img/amb-marian-rivera.webp" alt="Marian Rivera, Marstek brand ambassador, with a Marstek Venus E" width="640" height="640" decoding="async"><span>Marian Rivera</span></li>
@@ -622,40 +603,68 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round
   </div>
 </section>
 
-<!-- 08 · International awards -->
-<section class="sec sec--cool" data-section="awards">
+<!-- 08 · Product specifications -->
+<section class="sec sec--cool" data-section="specs">
   <div class="shell">
-    <h2>Internationally recognized.</h2>
+    <h2>Venus E 3.0 Specifications</h2>
+    <dl class="keys">
+      <div><dd>5.12 kWh</dd><dt>Battery capacity</dt></div>
+      <div><dd>2,500 W</dd><dt>Power output</dt></div>
+      <div><dd>10,000+</dd><dt>Rated battery cycles</dt></div>
+      <div><dd>15.36 kWh</dd><dt>Maximum expandable capacity</dt></div>
+      <div><dd>LiFePO4</dd><dt>Battery technology</dt></div>
+      <div><dd>IP65</dd><dt>Indoor and outdoor use</dt></div>
+    </dl>
+    <details class="fold">
+      <summary>View Full Specifications</summary>
+      <dl class="specs">
+        <div><dt>Solar compatibility</dt><dd>AC-coupled</dd></div>
+        <div><dt>Expandable</dt><dd>Up to 3 units</dd></div>
+        <div><dt>Backup switchover</dt><dd>20 ms</dd></div>
+        <div><dt>Noise</dt><dd>Under 30 dB</dd></div>
+        <div><dt>Size</dt><dd>48 × 15 × 62 cm</dd></div>
+        <div><dt>Connectivity</dt><dd>LAN, Wi-Fi, Bluetooth</dd></div>
+        <div><dt>Monitoring</dt><dd>Marstek app</dd></div>
+        <div><dt>Warranty</dt><dd>10-year replacement warranty, up to 80% capacity retention, subject to terms</dd></div>
+      </dl>
+    </details>
+  </div>
+</section>
+
+<!-- 09 · Awards -->
+<section class="sec" data-section="awards">
+  <div class="shell">
+    <h2>Internationally Recognized</h2>
     <ul class="awards">
-      <li><img data-src="/venus-e-3-offer/img/award-if-design.webp" alt="Marstek Venus E, winner of the iF Design Award 2026" width="900" height="440" decoding="async"></li>
-      <li><img data-src="/venus-e-3-offer/img/award-solarprosumer.webp" alt="Marstek, winner of the EUPD SolarProsumer Award 2025/26 for plug-in storage in Germany" width="900" height="440" decoding="async"></li>
+      <li><img data-src="/venus-e-3-offer/img/award-if-design.webp" alt="Marstek Venus E, winner of the iF Design Award 2026" width="900" height="440" decoding="async"><span>iF Design Award 2026</span></li>
+      <li><img data-src="/venus-e-3-offer/img/award-solarprosumer.webp" alt="Marstek, winner of the EUPD SolarProsumer Award 2025/26 for plug-in storage in Germany" width="900" height="440" decoding="async"><span>EUPD SolarProsumer Award 2025/26</span></li>
     </ul>
   </div>
 </section>
 
-<!-- 09 · FAQ -->
-<section class="sec" data-section="faq">
+<!-- 10 · FAQs -->
+<section class="sec sec--cool" data-section="faq">
   <div class="shell shell--narrow">
-    <h2>Frequently asked questions</h2>
+    <h2>FAQs</h2>
     <div class="faq">
-      <details data-faq><summary>Will it work with my existing solar system?</summary><p>In many cases, yes. It is AC-coupled, so it works alongside a compatible solar setup. Our Energy Consultant will confirm this for your home.</p></details>
-      <details data-faq><summary>How much can I save on electricity?</summary><p>It depends on your bill, your solar output and when you use power. Our Energy Consultant will show you what is realistic for your home.</p></details>
-      <details data-faq><summary>Can it run my air conditioner?</summary><p>One unit delivers up to 2,500 W, enough for a typical inverter air conditioner plus other essentials. How long depends on your appliances and setup.</p></details>
-      <details data-faq><summary>Can I use it without solar panels?</summary><p>Yes. It can charge from the grid and back up selected appliances.</p></details>
-      <details data-faq><summary>Is delivery and installation included?</summary><p>₱120,000 is the price of the unit. Delivery and installation are quoted separately, based on your location and setup. You see the full quotation before you decide.</p></details>
-      <details data-faq><summary>What does the warranty cover?</summary><p>A 10-year replacement warranty with up to 80% capacity retention, subject to warranty terms. You get the full terms with your quotation.</p></details>
-      <details data-faq><summary>Do you serve my area?</summary><p>Enter your city in the form and we will confirm what we can arrange for you.</p></details>
-      <details data-faq><summary>What happens after I inquire?</summary><p>An Energy Consultant calls you, asks about your bill and setup, then sends your quotation.</p></details>
+      <details data-faq><summary>Will it work with my existing solar system?</summary><p>It works with compatible solar systems. Our Energy Consultant will check your setup.</p></details>
+      <details data-faq><summary>How much can I save?</summary><p>Savings depend on your electricity usage and excess solar generation. We can help estimate your potential savings.</p></details>
+      <details data-faq><summary>Can it power my air conditioner during brownouts?</summary><p>Yes, provided the appliance is within the battery’s output limits and your backup system is properly configured.</p></details>
+      <details data-faq><summary>Can I use it without solar panels?</summary><p>Yes. It can store electricity from the grid for backup power.</p></details>
+      <details data-faq><summary>What is the warranty?</summary><p>10-year replacement warranty, subject to warranty terms.</p></details>
+      <details data-faq><summary>Do you deliver and install in my area?</summary><p>Share your location and our team will confirm availability.</p></details>
+      <details data-faq><summary>How much does installation cost?</summary><p>The battery costs ₱120,000. Delivery and installation costs depend on your location and setup. We’ll provide a complete quotation before purchase.</p></details>
     </div>
   </div>
 </section>
 
-<!-- 10 · Final call to action -->
+<!-- 11 · Closing call to action -->
 <section class="final" data-section="final">
   <div class="shell shell--narrow">
-    <h2>Ready to take control of your energy?</h2>
-    <a class="btn btn--lg" href="#quote" data-cta="final">Get a Free Consultation</a>
-    <p class="final__alt"><a href="#" data-messenger="final">Message us on Messenger</a> · Call <a href="tel:+639778178787" data-cta="final_call">0977 817 8787</a></p>
+    <h2>Ready to save more on electricity?</h2>
+    <p class="final__lead">Talk to an Energy Consultant today.</p>
+    <a class="btn" href="#quote" data-cta="final">Get a Free Consultation</a>
+    <p class="final__alt"><a href="tel:+639778178787" data-cta="final_call">Call 0977 817 8787</a> · <a href="#" data-messenger="final">Message us on Messenger</a></p>
   </div>
 </section>
 
@@ -664,7 +673,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round
 <footer class="foot">
   <div class="shell foot__in">
     <img data-src="/venus-e-3-offer/img/logo-light.webp" alt="Marstek Energy PH" width="280" height="61">
-    <p>Philippian Group of Companies<br><a href="tel:+639778178787" data-cta="footer_call">0977 817 8787</a> · <a href="tel:+639995217997" data-cta="footer_call_2">0999 521 7997</a></p>
+    <p><a href="tel:+639778178787" data-cta="footer_call">0977 817 8787</a> · <a href="tel:+639995217997" data-cta="footer_call_2">0999 521 7997</a><br>Privacy Policy · © 2026 Philippian Group of Companies</p>
   </div>
 </footer>
 
@@ -681,7 +690,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round
   <p class="zoom__count" data-zoom-count aria-live="polite"></p>
 </dialog>
 
-<script>window.EGP={"client":"marstek","product":"venus-e-3","endpoint":"https://script.google.com/macros/s/AKfycbw9_4H3881qx04flQaQgYGA2_ffdJjJkqoEouIxTBlAATw1oBVGMFLA1Nl2FZOSJpyKSw/exec","page_version":"v5","form_version":"f5","privacy_version":"2026-11-30b","phone_display":"0977 817 8787","messenger":{"page":"MarstekEnergyPH","ref":"lp-venus-e-3-offer"},"tracking":{"gtm_id":"","ga4_id":"G-YGEXTKDG90","meta_pixel_id":"","google_ads_id":"","google_ads_lead_label":""},"attribution_days":90};</script>
+<script>window.EGP={"client":"marstek","product":"venus-e-3","endpoint":"/__lead","page_version":"v6","form_version":"f6","privacy_version":"2026-11-30c","phone_display":"0977 817 8787","messenger":{"page":"MarstekEnergyPH","ref":"lp-venus-e-3-offer"},"tracking":{"gtm_id":"","ga4_id":"G-YGEXTKDG90","meta_pixel_id":"","google_ads_id":"","google_ads_lead_label":""},"attribution_days":90};</script>
 <script>/*
  * EGP ACQUISITION ENGINE — shared page script (same file for every client).
  *
