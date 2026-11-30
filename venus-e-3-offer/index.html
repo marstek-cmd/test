@@ -243,7 +243,9 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round
 .creds { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem 1rem; margin-top: var(--gap); }
 .creds li { display: flex; flex-direction: column; gap: 8px; font-size: .9375rem; font-weight: 600; line-height: 1.35; }
 .creds small { display: block; font-size: .8125rem; font-weight: 400; color: var(--ink-2); }
-.creds b { display: block; font-weight: 600; white-space: nowrap; }
+.creds__verify { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 20px; margin-top: 1.5rem; font-size: .9375rem; color: var(--ink-2); }
+.creds__verify .textlink { margin-top: 0; }
+.creds__verify b { font-weight: 600; color: var(--ink); white-space: nowrap; }
 .rows li { display: flex; gap: 14px; }
 .rows .ic { margin-top: 1px; }
 .rows p { margin-top: 4px; color: var(--ink-2); }
@@ -364,7 +366,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round
   .cta-row, .final { text-align: center; }
   .apps { grid-template-columns: repeat(6, 1fr); }
   .keys { grid-template-columns: repeat(3, 1fr); gap: 12px; }
-  .creds { grid-template-columns: repeat(4, auto); justify-content: start; gap: 1.5rem 3rem; }
+  .creds { grid-template-columns: repeat(4, 1fr); gap: 1.5rem 2rem; }
   .rows { grid-template-columns: repeat(3, 1fr); gap: 2.5rem; }
   .rows li { flex-direction: column; }
   .note:not(.note--ink) { text-align: left; }
@@ -404,6 +406,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round
     <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2.5 4.5 5.5v6c0 4.500 3 8 7.5 10 4.500-2 7.500-5.500 7.500-10v-6z"/><path d="m8.800 12 2.300 2.300 4.200-4.600"/></symbol>
     <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21.5s7-6.200 7-11.500a7 7 0 1 0-14 0c0 5.300 7 11.500 7 11.500z"/><circle cx="12" cy="10" r="2.500"/></symbol>
     <symbol id="i-tool" viewBox="0 0 24 24"><path d="M14.500 6.500a4 4 0 0 0 5 5L11 20a2.500 2.500 0 0 1-3.500-3.500z"/><path d="M14.500 6.500 17 4l3 3-2.500 2.500"/></symbol>
+    <symbol id="i-headset" viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 13.5h2.5a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-1A1.5 1.5 0 0 1 4 17zM20 13.5h-2.5a1 1 0 0 0-1 1v3a1 1 0 0 0 1 1h1A1.5 1.5 0 0 0 20 17z"/><path d="M20 17v1a3 3 0 0 1-3 3h-4"/></symbol>
     <symbol id="i-badge" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m9.300 9.200 1.900 1.900 3.500-3.800M8.500 14 7 21.500l5-2.500 5 2.500L15.500 14"/></symbol>
     <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></symbol>
     <symbol id="i-out" viewBox="0 0 24 24"><path d="M9 5H5v14h14v-4M13 5h6v6M19 5l-8 8"/></symbol>
@@ -443,15 +446,15 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round
 <!-- 02 · Credentials: the one distributor and company section -->
 <section class="sec sec--cool" data-section="credentials">
   <div class="shell">
-    <h2>Your trusted MARSTEK partner.</h2>
-    <p class="lead">Official authorized distributor backed by Philippian Group of Companies.</p>
+    <h2>Your Official MARSTEK Distributor in the Philippines.</h2>
+    <p class="lead">An authorized MARSTEK distributor backed by Philippian Group of Companies.</p>
     <ul class="creds">
-      <li><svg class="ic"><use href="#i-shield"/></svg><span>10-Year Warranty <small>(Subject to terms)</small></span></li>
-      <li><svg class="ic"><use href="#i-pin"/></svg><span>We cater to the whole Philippines</span></li>
-      <li><svg class="ic"><use href="#i-tool"/></svg><span>Local After-Sales Support</span></li>
-      <li><svg class="ic"><use href="#i-badge"/></svg><span>Distributor ID: <b>MSPH-AMS-26005</b></span></li>
+      <li><svg class="ic"><use href="#i-shield"/></svg><span>10-Year Warranty Protection <small>(Subject to terms)</small></span></li>
+      <li><svg class="ic"><use href="#i-pin"/></svg><span>Nationwide Coverage</span></li>
+      <li><svg class="ic"><use href="#i-headset"/></svg><span>Dedicated Local Support</span></li>
+      <li><svg class="ic"><use href="#i-badge"/></svg><span>Officially Accredited</span></li>
     </ul>
-    <a class="textlink" href="https://www.marstek.ph/distributors/" target="_blank" rel="noopener" data-cta="verify_distributor">Verify our accreditation<svg aria-hidden="true"><use href="#i-out"/></svg></a>
+    <p class="creds__verify"><a class="textlink" href="https://www.marstek.ph/distributors/" target="_blank" rel="noopener" data-cta="verify_distributor">Verify Our Authorized Distributorship<svg aria-hidden="true"><use href="#i-out"/></svg></a><span>Distributor ID: <b>MSPH-AMS-26005</b></span></p>
   </div>
 </section>
 
